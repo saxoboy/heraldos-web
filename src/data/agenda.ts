@@ -138,16 +138,16 @@ export const agendaList: AgendaYear[] = [
         title: "Jubileo Bronx",
       },
       {
-        id: "2027-06-11-trimestral",
-        date: "11 de junio de 2027",
-        title: "Trimestral NJ Sur / Delaware",
-      },
-      {
-        id: "2027-06-11-retiro",
+        id: "2027-06-11",
         date: "11 y 12 de junio de 2027",
         endDate: "2027-06-12",
         title: "Retiro de Líderes",
         highlight: true,
+      },
+      {
+        id: "2027-06-18",
+        date: "18 de junio de 2027",
+        title: "Trimestral NJ Sur / Delaware",
       },
       {
         id: "2027-07-09",
