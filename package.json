@@ -6,7 +6,7 @@
     "node": "24.x"
   },
   "scripts": {
-    "dev": "next dev & npx next-video sync -w",
+    "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
@@ -31,7 +31,6 @@
     "lucide-react": "^1.45.0",
     "next": "16.4.5",
     "next-themes": "^0.4.6",
-    "next-video": "^2.6.0",
     "react": "^19",
     "react-dom": "^19",
     "react-hook-form": "^7.71.2",
@@ -47,7 +46,7 @@
     "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "eslint": "^10.0.2",
+    "eslint": "^10.16.0",
     "eslint-config-next": "16.4.5",
     "postcss": "^8",
     "tailwindcss": "^4.2.1",

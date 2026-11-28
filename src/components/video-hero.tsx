@@ -1,7 +1,5 @@
 import React from "react";
 import Link from "next/link";
-// import Video from "next-video";
-// import videoLoop from "/videos/video-home.mp4?thumbnailTime=0";
 import { Button } from "./ui/button";
 
 const VideoHero = () => {
@@ -16,15 +14,6 @@ const VideoHero = () => {
           playsInline
           className="w-full object-cover relative mask-image"
         />
-        {/* <Video
-          src={videoLoop}
-          autoPlay
-          muted
-          loop
-          playsInline
-          controls={false}
-          className="w-full object-cover relative mask-image"
-        /> */}
         <div className="shadowVideo" />
         <div className="txtVideoHero">
           <h3 className="text-xs sm:text-base md:text-xl lg:text-xl text-orange-bg font-normal uppercase md:leading-8 md:tracking-[4px] lg:tracking-[6px] xl:tracking-[8px]">
