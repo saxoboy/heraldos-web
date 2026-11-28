@@ -119,7 +119,7 @@ const JuntaEjecutivaPage = () => {
           <TitleHeader
             txtTitle="Ejecutiva"
             txtSubtitle="Junta Ejecutiva Internacional"
-            txtSubtitleTwo="2025-2026"
+            txtSubtitleTwo="2026-2027"
           />
           <p className="text-center text-lg">
             Asociación de Caballeros Heraldos de Cristo C.L.A.

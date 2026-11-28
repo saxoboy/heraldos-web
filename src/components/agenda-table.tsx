@@ -69,6 +69,26 @@ const AgendaTable = ({
                           Predicador: {item.preacher}
                         </span>
                       )}
+                      {item.time && (
+                        <span className="block text-xs text-gray-600 mt-1">
+                          Hora: {item.time}
+                        </span>
+                      )}
+                      {item.location && (
+                        <span className="block text-xs text-gray-600 mt-1">
+                          Lugar: {item.location.name},{" "}
+                          <a
+                            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                              item.location.address
+                            )}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline hover:text-orange-bg-two"
+                          >
+                            {item.location.address}
+                          </a>
+                        </span>
+                      )}
                     </td>
                   </tr>
                 ))}

@@ -29,12 +29,12 @@ export const personalList: PersonalItem[] = [
   },
   {
     id: "3",
-    name: "Vidal E. Diaz",
-    image: "Vidal-E-Diaz.jpg",
+    name: "Otoniel Burgos",
+    image: "Otoniel-Burgos.jpg",
     position: "Secretario General",
-    address: "1807 Bonifant Rd.Silver Spring, MD. 0906",
-    phone: "(240) 644-8582",
-    email: "hfmllc@yahoo.com",
+    address: "",
+    phone: "(917) 498-4883",
+    email: "alleyeswillsee@yahoo.com",
   },
   {
     id: "4",
@@ -43,7 +43,7 @@ export const personalList: PersonalItem[] = [
     position: "Sub-Secretario General",
     address: "69th E. Street Attleboro, MA. 0270",
     phone: "(508) 840-2610",
-    email: "n.martinez63@icloud.com",
+    email: "A.martinez63@icloud.com",
   },
   {
     id: "5",

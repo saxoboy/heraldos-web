@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
 import TitleHeader from "@/components/title-header";
 import AgendaTable from "@/components/agenda-table";
 import { getAgendaProxima } from "@/data/agenda";
@@ -35,17 +37,16 @@ const EventosPage = () => {
         </header>
 
         <AgendaTable agenda={getAgendaProxima()} />
-        {/* TODO: reactivar cuando se suba el PDF de la agenda 2026-2027 a
-            /public/documentos (el archivo 2025-26 no existe y daba 404).
-        <div className="flex justify-center space-x-4 mb-8">
+        <div className="flex justify-center mb-8">
           <Button asChild variant="secondary">
             <Link
-              href={"/documentos/agenda-2026-27-asociacion-de-caballeros.pdf"}
+              href="/documentos/calendario-2026-27-asociacion-de-caballeros.pdf"
+              target="_blank"
             >
-              Descargar Agenda de Eventos
+              Ver calendario completo de actividades
             </Link>
           </Button>
-        </div> */}
+        </div>
         {/* <div className="text-center">
           <h1 className="text-4xl">Asociación de Caballeros</h1>
           <h2 className="text-2xl">Heraldos de Cristo C.L.A.</h2>

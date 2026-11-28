@@ -7,6 +7,13 @@ export interface AgendaItem {
   highlight?: boolean;
   /** Solo para eventos de varios dias: ultimo dia, en formato YYYY-MM-DD. */
   endDate?: string;
+  /** Hora de inicio tal como se muestra, p. ej. "6:30 p.m.". */
+  time?: string;
+  /** Lugar del evento: nombre de la iglesia y direccion. */
+  location?: {
+    name: string;
+    address: string;
+  };
 }
 
 export interface AgendaYear {
@@ -46,6 +53,11 @@ export const agendaList: AgendaYear[] = [
         date: "12 de diciembre de 2026",
         title: "Jubileo Washington DC",
         preacher: "Hno. Mauricio Stewart",
+        time: "6:30 p.m.",
+        location: {
+          name: "Iglesia Monte de Sion",
+          address: "4728 Gloucester Rd, Alexandria, VA 22312",
+        },
       },
     ],
   },
@@ -90,7 +102,7 @@ export const agendaList: AgendaYear[] = [
       {
         id: "2027-02-13",
         date: "13 de febrero de 2027",
-        title: "Pre-convención Mass. Norte / RH / Boston",
+        title: "Pre-convención Mass. Norte / RI / Boston",
       },
       {
         id: "2027-02-19",
