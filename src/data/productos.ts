@@ -18,12 +18,12 @@ export const products = [
   {
     id: 1,
     name: "Corbata",
-    image: "corbata-heraldos-2.jpeg",
+    image: "corbata.jpg",
   },
   {
     id: 2,
     name: "Pin",
-    image: "ping.jpeg",
+    image: "pin.jpg",
   },
   // {
   //   id: 3,
