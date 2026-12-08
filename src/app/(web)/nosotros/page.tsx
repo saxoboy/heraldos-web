@@ -36,10 +36,10 @@ const NosotrosPage = () => {
           <h2><Link href="/nosotros/junta-ejecutiva">Junta Directiva</Link></h2>
         </div>
         <div className="w-full lg:w-1/3 text-center">
-          <h2><Link href="/nosotros/vicepresidentes-condados">Presidentes de Paises Foreanos</Link></h2>
+          <h2><Link href="/nosotros/vicepresidentes-condados">Vicepresidentes de Condados</Link></h2>
         </div>
         <div className="w-full lg:w-1/3 text-center">
-          <h2><Link href="/nosotros/presidentes-paises-foraneos">Vicepresidentes de Condados</Link></h2>
+          <h2><Link href="/nosotros/presidentes-paises-foraneos">Presidentes de Países Foráneos</Link></h2>
         </div>
       </section>
     </>
