@@ -416,4 +416,18 @@ export const noticiasList: NoticiasItem[] = [
     date: "Diciembre 2026",
     content: "",
   },
+  {
+    id: 18,
+    title: "Culto Jubileo de Washington DC",
+    slug: "jubileo-washington-2026",
+    photos: [
+      "/images/noticias/jubileo-washington-2026/jubileo-washington-2026-1.jpeg",
+      "/images/noticias/jubileo-washington-2026/jubileo-washington-2026-2.jpeg",
+      "/images/noticias/jubileo-washington-2026/jubileo-washington-2026-3.jpeg",
+      "/images/noticias/jubileo-washington-2026/jubileo-washington-2026-4.jpeg",
+    ],
+    category: "Culto",
+    date: "Sábado 12 Diciembre 2026",
+    content: "",
+  },
 ];
